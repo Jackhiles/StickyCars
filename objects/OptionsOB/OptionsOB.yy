@@ -1,33 +1,33 @@
 {
-    "id": "84ac8303-101d-4ef1-bd0d-1ba01938f0a9",
+    "id": "00fdc919-ce0b-4845-b207-f7d062e5001c",
     "modelName": "GMObject",
     "mvc": "1.0",
-    "name": "OptionsOB",
+    "name": "Optionsob",
     "eventList": [
         {
-            "id": "a4c603e7-580c-413b-bcaa-cd5b3e79e274",
+            "id": "e1be6f47-76ce-454e-b02b-c7eef6f63cd7",
             "modelName": "GMEvent",
             "mvc": "1.0",
             "IsDnD": true,
             "collisionObjectId": "00000000-0000-0000-0000-000000000000",
-            "enumb": 0,
-            "eventtype": 0,
-            "m_owner": "84ac8303-101d-4ef1-bd0d-1ba01938f0a9"
+            "enumb": 7,
+            "eventtype": 6,
+            "m_owner": "00fdc919-ce0b-4845-b207-f7d062e5001c"
         },
         {
-            "id": "43638cfd-2ef9-4ad3-9975-73216a0d9c62",
+            "id": "557425e3-3492-4816-9c62-384378ccc8fd",
             "modelName": "GMEvent",
             "mvc": "1.0",
-            "IsDnD": true,
+            "IsDnD": false,
             "collisionObjectId": "00000000-0000-0000-0000-000000000000",
-            "enumb": 4,
-            "eventtype": 6,
-            "m_owner": "84ac8303-101d-4ef1-bd0d-1ba01938f0a9"
+            "enumb": 27,
+            "eventtype": 10,
+            "m_owner": "00fdc919-ce0b-4845-b207-f7d062e5001c"
         }
     ],
     "maskSpriteId": "00000000-0000-0000-0000-000000000000",
     "overriddenProperties": null,
-    "parentObjectId": "26857bb2-4acd-49e4-91e1-cc9fe1eae2a0",
+    "parentObjectId": "00000000-0000-0000-0000-000000000000",
     "persistent": false,
     "physicsAngularDamping": 0.1,
     "physicsDensity": 0.5,
@@ -38,11 +38,13 @@
     "physicsObject": false,
     "physicsRestitution": 0.1,
     "physicsSensor": false,
-    "physicsShape": 1,
-    "physicsShapePoints": null,
+    "physicsShape": 0,
+    "physicsShapePoints": [
+        
+    ],
     "physicsStartAwake": true,
     "properties": null,
     "solid": false,
-    "spriteId": "be32abcf-9dbc-460a-b943-39cdd9494c25",
+    "spriteId": "2521fe73-41ac-425f-b450-4e283c630cff",
     "visible": true
 }

@@ -1,0 +1,31 @@
+{
+    "id": "f777a39e-5b63-46b4-86c7-791fdb933ebe",
+    "modelName": "GMFolder",
+    "mvc": "1.1",
+    "name": "f777a39e-5b63-46b4-86c7-791fdb933ebe",
+    "children": [
+        "50f352c2-6b81-4d23-8d88-f7fc816f9911",
+        "02b1be00-ed96-4a25-861c-0db4e07c1579",
+        "9ef392ac-a363-4086-9bbe-d9e06eaaf56c",
+        "7cfb4f4c-bc37-48ce-b5b1-37d1bd101d38",
+        "b3913953-441e-4b0a-8f59-b1aab5c59866",
+        "b2297b9b-2354-4c5b-999b-8fa2e37791c6",
+        "ad1bc9dd-2a6d-4271-b72b-0d6d2c041ceb",
+        "c4727999-72a4-4127-80e4-07ea21479be7",
+        "3e3a2cda-d1e3-4a5a-9546-6893d46b19a8",
+        "bcfd17ce-4bdf-4d73-8da2-d475e8d38f01",
+        "9b66e7bf-815a-4443-acdc-6b64a9731af7",
+        "5c6ecf7b-1f57-48d3-aa5a-c17ef84f9223",
+        "4e021a0a-c5b5-462c-9849-09e06dfb87a6",
+        "72d006f3-adea-4e2e-806a-b17eb52b4d1b",
+        "18e1bb19-e01e-4806-8da9-53be614d95ec",
+        "12087566-773c-4eb9-a80d-7eff676f43cc",
+        "d4acfb2e-7096-4189-b7d2-a24f1a968984",
+        "290619eb-35ae-4d3f-9a40-4c748d5a7404",
+        "fcdaf8ea-9526-4f7b-bf99-9b8d5f127a0f"
+    ],
+    "filterType": "GMScript",
+    "folderName": "action",
+    "isDefaultView": false,
+    "localisedFolderName": ""
+}

@@ -1,1 +1,0 @@
-global.gas += choose(3,20);

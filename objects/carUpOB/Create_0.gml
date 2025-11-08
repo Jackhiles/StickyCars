@@ -1,26 +1,20 @@
-state = "normal"
-car = choose("car","taxi","semi")
-if car = "taxi"
-{
-	sprite_index = Taxi;
-	image_index = 0;
-	v_speed = irandom_range(4,8)
-}
-if car = "car"
-{
-	sprite_index = newothercar;
-	image_index = 0;
-	v_speed = irandom_range(4,7)
-}
-if car = "semi"
-{
-	sprite_index = Semi1;
-	image_index = 0;
-	v_speed = irandom_range(3,6)
-}
+/// @DnDAction : YoYo Games.Common.Execute_Code
+/// @DnDVersion : 1
+/// @DnDHash : 13A6BE36
+/// @DnDArgument : "code" "$(13_10)"
 
-vspeed = v_speed;
-direction = 270;
 
-image_xscale = 1.139;
-image_yscale = 1.139;
+/// @DnDAction : YoYo Games.Random.Choose
+/// @DnDVersion : 1
+/// @DnDHash : 78172FE0
+/// @DnDInput : 2
+/// @DnDArgument : "var" "speed"
+/// @DnDArgument : "option" "5"
+/// @DnDArgument : "option_1" "10"
+speed = choose(5, 10);
+
+/// @DnDAction : YoYo Games.Movement.Set_Direction_Fixed
+/// @DnDVersion : 1.1
+/// @DnDHash : 75B0FB51
+/// @DnDArgument : "direction" "90"
+direction = 90;

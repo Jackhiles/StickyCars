@@ -1,4 +1,6 @@
 /// @DnDAction : YoYo Games.Common.Execute_Code
 /// @DnDVersion : 1
-/// @DnDHash : 6AF1C0E1
-/// @DnDArgument : "code" ""
+/// @DnDHash : 55A81036
+/// @DnDArgument : "code" "x = mouse_x;$(13_10)y = mouse_y;"
+x = mouse_x;
+y = mouse_y;

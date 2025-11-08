@@ -1,33 +1,33 @@
 {
-    "id": "d3057cab-1dfa-4544-a288-63576e26095e",
+    "id": "b4bf8238-6e9d-4f6a-a89b-8eefc842b29f",
     "modelName": "GMObject",
     "mvc": "1.0",
-    "name": "MenuOB",
+    "name": "menuob",
     "eventList": [
         {
-            "id": "f7c33acf-8577-42d9-bb98-18be905e6f41",
+            "id": "94346073-0795-437c-b410-7a6d4688a418",
             "modelName": "GMEvent",
             "mvc": "1.0",
-            "IsDnD": true,
+            "IsDnD": false,
             "collisionObjectId": "00000000-0000-0000-0000-000000000000",
             "enumb": 0,
             "eventtype": 0,
-            "m_owner": "d3057cab-1dfa-4544-a288-63576e26095e"
+            "m_owner": "b4bf8238-6e9d-4f6a-a89b-8eefc842b29f"
         },
         {
-            "id": "88dc4f4a-c42a-4d7e-bd36-a42dde96664c",
+            "id": "e83a74c0-0011-429d-8a0c-9ad7d891b671",
             "modelName": "GMEvent",
             "mvc": "1.0",
             "IsDnD": true,
             "collisionObjectId": "00000000-0000-0000-0000-000000000000",
-            "enumb": 4,
+            "enumb": 7,
             "eventtype": 6,
-            "m_owner": "d3057cab-1dfa-4544-a288-63576e26095e"
+            "m_owner": "b4bf8238-6e9d-4f6a-a89b-8eefc842b29f"
         }
     ],
     "maskSpriteId": "00000000-0000-0000-0000-000000000000",
     "overriddenProperties": null,
-    "parentObjectId": "26857bb2-4acd-49e4-91e1-cc9fe1eae2a0",
+    "parentObjectId": "00000000-0000-0000-0000-000000000000",
     "persistent": false,
     "physicsAngularDamping": 0.1,
     "physicsDensity": 0.5,
@@ -38,11 +38,13 @@
     "physicsObject": false,
     "physicsRestitution": 0.1,
     "physicsSensor": false,
-    "physicsShape": 1,
-    "physicsShapePoints": null,
+    "physicsShape": 0,
+    "physicsShapePoints": [
+        
+    ],
     "physicsStartAwake": true,
     "properties": null,
     "solid": false,
-    "spriteId": "be32abcf-9dbc-460a-b943-39cdd9494c25",
+    "spriteId": "61ea5d20-011c-4034-bd8f-e281ad19b447",
     "visible": true
 }

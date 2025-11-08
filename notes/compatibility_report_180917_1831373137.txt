@@ -1,0 +1,497 @@
+Converting GML script : exCamera.gml
+Converted description : /// @description ex_camera_clear_bounds(cameraName)/// @function ex_camera_clear_bounds
+/// @param cameraName
+Converted string : line 10 : 'exCamera: Error, could not find camera with name "' -> "exCamera: Error, could not find camera with name \""
+Converted string : line 10 : '"' -> "\""
+
+Converting GML script : exCamera.gml
+Converted description : /// @description ex_camera_count()/// @function ex_camera_count
+
+Converting GML script : exCamera.gml
+Converted builtin : line 218 : view_xview[_view] -> __view_get( e__VW.XView, _view )
+Converted builtin : line 222 : view_xview[_view] -> __view_get( e__VW.XView, _view )
+Converted builtin : line 248 : view_xview[_view] -> __view_get( e__VW.XView, _view )
+Converted builtin : line 236 : view_xview[_view] = _focus_x -> __view_set( e__VW.XView, _view, _focus_x )
+Converted builtin : line 255 : view_xview[_view] += _zoom_end_x -> __view_set( e__VW.XView, _view, __view_get( e__VW.XView, _view ) + (_zoom_end_x) )
+Converted builtin : line 276 : view_xview[_view] = _focus_x_u -> __view_set( e__VW.XView, _view, _focus_x_u )
+Converted builtin : line 296 : view_xview[_view] += _zoom_end_x -> __view_set( e__VW.XView, _view, __view_get( e__VW.XView, _view ) + (_zoom_end_x) )
+Converted builtin : line 219 : view_yview[_view] -> __view_get( e__VW.YView, _view )
+Converted builtin : line 223 : view_yview[_view] -> __view_get( e__VW.YView, _view )
+Converted builtin : line 249 : view_yview[_view] -> __view_get( e__VW.YView, _view )
+Converted builtin : line 237 : view_yview[_view] = _focus_y -> __view_set( e__VW.YView, _view, _focus_y )
+Converted builtin : line 256 : view_yview[_view] += _zoom_end_y -> __view_set( e__VW.YView, _view, __view_get( e__VW.YView, _view ) + (_zoom_end_y) )
+Converted builtin : line 277 : view_yview[_view] = _focus_y_u -> __view_set( e__VW.YView, _view, _focus_y_u )
+Converted builtin : line 297 : view_yview[_view] += _zoom_end_y -> __view_set( e__VW.YView, _view, __view_get( e__VW.YView, _view ) + (_zoom_end_y) )
+Converted builtin : line 12 : view_wview[_view] -> __view_get( e__VW.WView, _view )
+Converted builtin : line 30 : view_wview[_view] = _width -> __view_set( e__VW.WView, _view, _width )
+Converted builtin : line 244 : view_wview[_view] = view_wport[_view] * (_zoom / 100) -> __view_set( e__VW.WView, _view, view_wport[_view] * (_zoom / 100) )
+Converted builtin : line 284 : view_wview[_view] = view_wport[_view] * (_zoom / 100) -> __view_set( e__VW.WView, _view, view_wport[_view] * (_zoom / 100) )
+Converted builtin : line 13 : view_hview[_view] -> __view_get( e__VW.HView, _view )
+Converted builtin : line 37 : view_hview[_view] = _height -> __view_set( e__VW.HView, _view, _height )
+Converted builtin : line 245 : view_hview[_view] = view_hport[_view] * (_zoom / 100) -> __view_set( e__VW.HView, _view, view_hport[_view] * (_zoom / 100) )
+Converted builtin : line 285 : view_hview[_view] = view_hport[_view] * (_zoom / 100) -> __view_set( e__VW.HView, _view, view_hport[_view] * (_zoom / 100) )
+Converted builtin : line 14 : view_angle[_view] -> __view_get( e__VW.Angle, _view )
+Converted builtin : line 98 : view_angle[_view] = _angle -> __view_set( e__VW.Angle, _view, _angle )
+Converted builtin : line 308 : view_visible[_view] = true -> __view_set( e__VW.Visible, _view, true )
+Converted builtin : line 96 : view_xport[_view] = _xport -> __view_set( e__VW.XPort, _view, _xport )
+Converted builtin : line 97 : view_yport[_view] = _yport -> __view_set( e__VW.YPort, _view, _yport )
+Converted builtin : line 31 : view_wport[_view] = _width -> __view_set( e__VW.WPort, _view, _width )
+Converted builtin : line 38 : view_hport[_view] = _height -> __view_set( e__VW.HPort, _view, _height )
+Converted description : /// @description ex_camera_create(name, view, x, y, width, height, scrollX, scrollY, angle, zoom, focusInstance, limitBounds, boundX, boundY, boundWidth, boundHeight)/// @function ex_camera_create
+/// @param name
+/// @param  view
+/// @param  x
+/// @param  y
+/// @param  width
+/// @param  height
+/// @param  scrollX
+/// @param  scrollY
+/// @param  angle
+/// @param  zoom
+/// @param  focusInstance
+/// @param  limitBounds
+/// @param  boundX
+/// @param  boundY
+/// @param  boundWidth
+/// @param  boundHeight
+Converted string : line 109 : 'exCamera: Error, camera name "' -> "exCamera: Error, camera name \""
+Converted string : line 109 : '" already exists, camera names must be unique' -> "\" already exists, camera names must be unique"
+Converted string : line 328 : 'exCamera: Created camera with name "' -> "exCamera: Created camera with name \""
+Converted string : line 328 : '" [' -> "\" ["
+Converted string : line 328 : ']' -> "]"
+Converted builtin : line 261 : view_wport[_view] -> __view_get( e__VW.WPort, _view )
+Converted builtin : line 301 : view_wport[_view] -> __view_get( e__VW.WPort, _view )
+Converted builtin : line 262 : view_hport[_view] -> __view_get( e__VW.HPort, _view )
+Converted builtin : line 302 : view_hport[_view] -> __view_get( e__VW.HPort, _view )
+
+Converting GML script : exCamera.gml
+Converted description : /// @description ex_camera_destroy(cameraName)/// @function ex_camera_destroy
+/// @param cameraName
+Converted string : line 10 : 'exCamera: Error, could not find camera with name "' -> "exCamera: Error, could not find camera with name \""
+Converted string : line 10 : '"' -> "\""
+Converted string : line 22 : 'exCamera: Removed camera with name "' -> "exCamera: Removed camera with name \""
+Converted string : line 22 : '"' -> "\""
+
+Converting GML script : exCamera.gml
+Converted description : /// @description ex_camera_fade(cameraName, alpha, duration, easing, color, onComplete, onCompleteArguments)/// @function ex_camera_fade
+/// @param cameraName
+/// @param  alpha
+/// @param  duration
+/// @param  easing
+/// @param  color
+/// @param  onComplete
+/// @param  onCompleteArguments
+Converted string : line 32 : 'exCamera: Error, could not find camera with name "' -> "exCamera: Error, could not find camera with name \""
+Converted string : line 32 : '"' -> "\""
+Converted string : line 51 : 'exCamera: camera "' -> "exCamera: camera \""
+Converted string : line 51 : '" has started fading' -> "\" has started fading"
+
+Converting GML script : exCamera.gml
+Converted description : /// @description ex_camera_fade_in(cameraName, duration, easing, color, onComplete, onCompleteArguments)/// @function ex_camera_fade_in
+/// @param cameraName
+/// @param  duration
+/// @param  easing
+/// @param  color
+/// @param  onComplete
+/// @param  onCompleteArguments
+
+Converting GML script : exCamera.gml
+Converted description : /// @description ex_camera_fade_out(cameraName, duration, easing, color, onComplete, onCompleteArguments)/// @function ex_camera_fade_out
+/// @param cameraName
+/// @param  duration
+/// @param  easing
+/// @param  color
+/// @param  onComplete
+/// @param  onCompleteArguments
+
+Converting GML script : exCamera.gml
+Converted description : /// @description ex_camera_flash(cameraName, intensity, duration, easing, color, blendMode, onComplete, onCompleteArguments)/// @function ex_camera_flash
+/// @param cameraName
+/// @param  intensity
+/// @param  duration
+/// @param  easing
+/// @param  color
+/// @param  blendMode
+/// @param  onComplete
+/// @param  onCompleteArguments
+Converted string : line 33 : 'exCamera: Error, could not find camera with name "' -> "exCamera: Error, could not find camera with name \""
+Converted string : line 33 : '"' -> "\""
+Converted string : line 61 : 'exCamera: camera "' -> "exCamera: camera \""
+Converted string : line 61 : '" has started flashing' -> "\" has started flashing"
+
+Converting GML script : exCamera.gml
+Converted description : /// @description ex_camera_get_debug_mode()/// @function ex_camera_get_debug_mode
+
+Converting GML script : exCamera.gml
+Converted description : /// @description ex_camera_get_fade_color(cameraName)/// @function ex_camera_get_fade_color
+/// @param cameraName
+Converted string : line 13 : 'exCamera: Error, could not find camera with name "' -> "exCamera: Error, could not find camera with name \""
+Converted string : line 13 : '"' -> "\""
+
+Converting GML script : exCamera.gml
+Converted description : /// @description ex_camera_get_height(cameraName)/// @function ex_camera_get_height
+/// @param cameraName
+Converted string : line 13 : 'exCamera: Error, could not find camera with name "' -> "exCamera: Error, could not find camera with name \""
+Converted string : line 13 : '"' -> "\""
+
+Converting GML script : exCamera.gml
+Converted description : /// @description ex_camera_get_index(cameraName)/// @function ex_camera_get_index
+/// @param cameraName
+Converted string : line 13 : 'exCamera: Error, could not find camera with name "' -> "exCamera: Error, could not find camera with name \""
+Converted string : line 13 : '"' -> "\""
+
+Converting GML script : exCamera.gml
+Converted description : /// @description ex_camera_get_name(cameraIndex)/// @function ex_camera_get_name
+/// @param cameraIndex
+
+Converting GML script : exCamera.gml
+Converted description : /// @description ex_camera_get_safe_area(cameraName)/// @function ex_camera_get_safe_area
+/// @param cameraName
+Converted string : line 13 : 'exCamera: Error, could not find camera with name "' -> "exCamera: Error, could not find camera with name \""
+Converted string : line 13 : '"' -> "\""
+
+Converting GML script : exCamera.gml
+Converted description : /// @description ex_camera_get_scroll_position_x(cameraName)/// @function ex_camera_get_scroll_position_x
+/// @param cameraName
+Converted string : line 13 : 'exCamera: Error, could not find camera with name "' -> "exCamera: Error, could not find camera with name \""
+Converted string : line 13 : '"' -> "\""
+
+Converting GML script : exCamera.gml
+Converted description : /// @description ex_camera_get_scroll_position_y(cameraName)/// @function ex_camera_get_scroll_position_y
+/// @param cameraName
+Converted string : line 13 : 'exCamera: Error, could not find camera with name "' -> "exCamera: Error, could not find camera with name \""
+Converted string : line 13 : '"' -> "\""
+
+Converting GML script : exCamera.gml
+Converted description : /// @description ex_camera_get_tilt_angle(cameraName)/// @function ex_camera_get_tilt_angle
+/// @param cameraName
+Converted string : line 13 : 'exCamera: Error, could not find camera with name "' -> "exCamera: Error, could not find camera with name \""
+Converted string : line 13 : '"' -> "\""
+
+Converting GML script : exCamera.gml
+Converted description : /// @description ex_camera_get_view_index(cameraName)/// @function ex_camera_get_view_index
+/// @param cameraName
+Converted string : line 13 : 'exCamera: Error, could not find camera with name "' -> "exCamera: Error, could not find camera with name \""
+Converted string : line 13 : '"' -> "\""
+
+Converting GML script : exCamera.gml
+Converted description : /// @description ex_camera_get_width(cameraName)/// @function ex_camera_get_width
+/// @param cameraName
+Converted string : line 13 : 'exCamera: Error, could not find camera with name "' -> "exCamera: Error, could not find camera with name \""
+Converted string : line 13 : '"' -> "\""
+
+Converting GML script : exCamera.gml
+Converted builtin : line 16 : view_xport[_view] -> __view_get( e__VW.XPort, _view )
+Converted description : /// @description ex_camera_get_x(cameraName)/// @function ex_camera_get_x
+/// @param cameraName
+Converted string : line 13 : 'exCamera: Error, could not find camera with name "' -> "exCamera: Error, could not find camera with name \""
+Converted string : line 13 : '"' -> "\""
+
+Converting GML script : exCamera.gml
+Converted builtin : line 16 : view_yport[_view] -> __view_get( e__VW.YPort, _view )
+Converted description : /// @description ex_camera_get_y(cameraName)/// @function ex_camera_get_y
+/// @param cameraName
+Converted string : line 13 : 'exCamera: Error, could not find camera with name "' -> "exCamera: Error, could not find camera with name \""
+Converted string : line 13 : '"' -> "\""
+
+Converting GML script : exCamera.gml
+Converted description : /// @description ex_camera_get_zoom_offset_x(cameraName)/// @function ex_camera_get_zoom_offset_x
+/// @param cameraName
+Converted string : line 13 : 'exCamera: Error, could not find camera with name "' -> "exCamera: Error, could not find camera with name \""
+Converted string : line 13 : '"' -> "\""
+
+Converting GML script : exCamera.gml
+Converted description : /// @description ex_camera_get_zoom_offset_y(cameraName)/// @function ex_camera_get_zoom_offset_y
+/// @param cameraName
+Converted string : line 13 : 'exCamera: Error, could not find camera with name "' -> "exCamera: Error, could not find camera with name \""
+Converted string : line 13 : '"' -> "\""
+
+Converting GML script : exCamera.gml
+Converted description : /// @description ex_camera_get_zoom_scale(cameraName, normalize)/// @function ex_camera_get_zoom_scale
+/// @param cameraName
+/// @param  normalize
+Converted string : line 18 : 'exCamera: Error, could not find camera with name "' -> "exCamera: Error, could not find camera with name \""
+Converted string : line 18 : '"' -> "\""
+
+Converting GML script : exCamera.gml
+Converted description : /// @description ex_camera_initialize()/// @function ex_camera_initialize
+Converted string : line 5 : 'exCamera: Warning, Camera system is already initialized' -> "exCamera: Warning, Camera system is already initialized"
+
+Converting GML script : exCamera.gml
+Converted description : /// @description ex_camera_is_shaking(cameraName)/// @function ex_camera_is_shaking
+/// @param cameraName
+Converted string : line 13 : 'exCamera: Error, could not find camera with name "' -> "exCamera: Error, could not find camera with name \""
+Converted string : line 13 : '"' -> "\""
+
+Converting GML script : exCamera.gml
+Converted builtin : line 16 : view_visible[_view] -> __view_get( e__VW.Visible, _view )
+Converted description : /// @description ex_camera_is_visible(cameraName)/// @function ex_camera_is_visible
+/// @param cameraName
+Converted string : line 13 : 'exCamera: Error, could not find camera with name "' -> "exCamera: Error, could not find camera with name \""
+Converted string : line 13 : '"' -> "\""
+
+Converting GML script : exCamera.gml
+Converted builtin : line 39 : view_xport[_view] -> __view_get( e__VW.XPort, _view )
+Converted builtin : line 40 : view_yport[_view] -> __view_get( e__VW.YPort, _view )
+Converted builtin : line 43 : view_wport[_view] -> __view_get( e__VW.WPort, _view )
+Converted builtin : line 44 : view_hport[_view] -> __view_get( e__VW.HPort, _view )
+Converted description : /// @description ex_camera_resize(cameraName, x, y, width, height, duration, easing, onComplete, onCompleteArguments)/// @function ex_camera_resize
+/// @param cameraName
+/// @param  x
+/// @param  y
+/// @param  width
+/// @param  height
+/// @param  duration
+/// @param  easing
+/// @param  onComplete
+/// @param  onCompleteArguments
+Converted string : line 42 : 'exCamera: Error, could not find camera with name "' -> "exCamera: Error, could not find camera with name \""
+Converted string : line 42 : '"' -> "\""
+
+Converting GML script : exCamera.gml
+Converted description : /// @description ex_camera_scroll_by(cameraName, x, y, duration, easing, onComplete, onCompleteArguments)/// @function ex_camera_scroll_by
+/// @param cameraName
+/// @param  x
+/// @param  y
+/// @param  duration
+/// @param  easing
+/// @param  onComplete
+/// @param  onCompleteArguments
+Converted string : line 33 : 'exCamera: Error, could not find camera with name "' -> "exCamera: Error, could not find camera with name \""
+Converted string : line 33 : '"' -> "\""
+Converted string : line 44 : 'exCamera: camera "' -> "exCamera: camera \""
+Converted string : line 44 : '" has started scrolling by ' -> "\" has started scrolling by "
+
+Converting GML script : exCamera.gml
+Converted description : /// @description ex_camera_scroll_to_object(cameraName, instanceID, duration, easing, center, onComplete, onCompleteArguments)/// @function ex_camera_scroll_to_object
+/// @param cameraName
+/// @param  instanceID
+/// @param  duration
+/// @param  easing
+/// @param  center
+/// @param  onComplete
+/// @param  onCompleteArguments
+
+Converting GML script : exCamera.gml
+Converted builtin : line 72 : view_xview[_view] -> __view_get( e__VW.XView, _view )
+Converted builtin : line 74 : view_yview[_view] -> __view_get( e__VW.YView, _view )
+Converted description : /// @description ex_camera_scroll_to_point(cameraName, x, y, duration, easing, center, onComplete, onCompleteArguments)/// @function ex_camera_scroll_to_point
+/// @param cameraName
+/// @param  x
+/// @param  y
+/// @param  duration
+/// @param  easing
+/// @param  center
+/// @param  onComplete
+/// @param  onCompleteArguments
+Converted string : line 37 : 'exCamera: Error, could not find camera with name "' -> "exCamera: Error, could not find camera with name \""
+Converted string : line 37 : '"' -> "\""
+
+Converting GML script : exCamera.gml
+Converted description : /// @description ex_camera_set_bounds(cameraName, x, y, width, height)/// @function ex_camera_set_bounds
+/// @param cameraName
+/// @param  x
+/// @param  y
+/// @param  width
+/// @param  height
+Converted string : line 14 : 'exCamera: Error, could not find camera with name "' -> "exCamera: Error, could not find camera with name \""
+Converted string : line 14 : '"' -> "\""
+
+Converting GML script : exCamera.gml
+Converted description : /// @description ex_camera_set_debug_mode(enabled)/// @function ex_camera_set_debug_mode
+/// @param enabled
+
+Converting GML script : exCamera.gml
+Converted description : /// @description ex_camera_set_fade_alpha(cameraName, alpha)/// @function ex_camera_set_fade_alpha
+/// @param cameraName
+/// @param  alpha
+Converted string : line 15 : 'exCamera: Error, could not find camera with name "' -> "exCamera: Error, could not find camera with name \""
+Converted string : line 15 : '"' -> "\""
+
+Converting GML script : exCamera.gml
+Converted description : /// @description ex_camera_set_fade_color(cameraName, color)/// @function ex_camera_set_fade_color
+/// @param cameraName
+/// @param  color
+Converted string : line 15 : 'exCamera: Error, could not find camera with name "' -> "exCamera: Error, could not find camera with name \""
+Converted string : line 15 : '"' -> "\""
+
+Converting GML script : exCamera.gml
+Converted description : /// @description ex_camera_set_fade_draw_target(cameraName, drawTarget)/// @function ex_camera_set_fade_draw_target
+/// @param cameraName
+/// @param  drawTarget
+Converted string : line 15 : 'exCamera: Error, could not find camera with name "' -> "exCamera: Error, could not find camera with name \""
+Converted string : line 15 : '"' -> "\""
+
+Converting GML script : exCamera.gml
+Converted description : /// @description ex_camera_set_flash_blend(cameraName, blendMode)/// @function ex_camera_set_flash_blend
+/// @param cameraName
+/// @param  blendMode
+Converted string : line 15 : 'exCamera: Error, could not find camera with name "' -> "exCamera: Error, could not find camera with name \""
+Converted string : line 15 : '"' -> "\""
+
+Converting GML script : exCamera.gml
+Converted description : /// @description ex_camera_set_flash_color(cameraName, color)/// @function ex_camera_set_flash_color
+/// @param cameraName
+/// @param  color
+Converted string : line 15 : 'exCamera: Error, could not find camera with name "' -> "exCamera: Error, could not find camera with name \""
+Converted string : line 15 : '"' -> "\""
+
+Converting GML script : exCamera.gml
+Converted description : /// @description ex_camera_set_flash_draw_target(cameraName, drawTarget)/// @function ex_camera_set_flash_draw_target
+/// @param cameraName
+/// @param  drawTarget
+Converted string : line 15 : 'exCamera: Error, could not find camera with name "' -> "exCamera: Error, could not find camera with name \""
+Converted string : line 15 : '"' -> "\""
+
+Converting GML script : exCamera.gml
+Converted builtin : line 19 : view_xport[_view] = _value_x -> __view_set( e__VW.XPort, _view, _value_x )
+Converted builtin : line 20 : view_yport[_view] = _value_y -> __view_set( e__VW.YPort, _view, _value_y )
+Converted description : /// @description ex_camera_set_position(cameraName, x, y)/// @function ex_camera_set_position
+/// @param cameraName
+/// @param  x
+/// @param  y
+Converted string : line 17 : 'exCamera: Error, could not find camera with name "' -> "exCamera: Error, could not find camera with name \""
+Converted string : line 17 : '"' -> "\""
+
+Converting GML script : exCamera.gml
+Converted description : /// @description ex_camera_set_safe_area(cameraName, value)/// @function ex_camera_set_safe_area
+/// @param cameraName
+/// @param  value
+Converted string : line 15 : 'exCamera: Error, could not find camera with name "' -> "exCamera: Error, could not find camera with name \""
+Converted string : line 15 : '"' -> "\""
+
+Converting GML script : exCamera.gml
+Converted description : /// @description ex_camera_set_scroll_position_at_object(cameraName, instanceID, center)/// @function ex_camera_set_scroll_position_at_object
+/// @param cameraName
+/// @param  instanceID
+/// @param  center
+Converted string : line 22 : 'exCamera: Error, could not find camera with name "' -> "exCamera: Error, could not find camera with name \""
+Converted string : line 22 : '"' -> "\""
+
+Converting GML script : exCamera.gml
+Converted description : /// @description ex_camera_set_scroll_position_at_point(cameraName, x, y, center)/// @function ex_camera_set_scroll_position_at_point
+/// @param cameraName
+/// @param  x
+/// @param  y
+/// @param  center
+Converted string : line 24 : 'exCamera: Error, could not find camera with name "' -> "exCamera: Error, could not find camera with name \""
+Converted string : line 24 : '"' -> "\""
+
+Converting GML script : exCamera.gml
+Converted builtin : line 21 : view_wview[_view] = _value_width -> __view_set( e__VW.WView, _view, _value_width )
+Converted builtin : line 22 : view_hview[_view] = _value_height -> __view_set( e__VW.HView, _view, _value_height )
+Converted builtin : line 23 : view_wport[_view] = _value_width -> __view_set( e__VW.WPort, _view, _value_width )
+Converted builtin : line 24 : view_hport[_view] = _value_height -> __view_set( e__VW.HPort, _view, _value_height )
+Converted description : /// @description ex_camera_set_size(cameraName, width, height)/// @function ex_camera_set_size
+/// @param cameraName
+/// @param  width
+/// @param  height
+Converted string : line 19 : 'exCamera: Error, could not find camera with name "' -> "exCamera: Error, could not find camera with name \""
+Converted string : line 19 : '"' -> "\""
+
+Converting GML script : exCamera.gml
+Converted builtin : line 20 : view_angle[_view] = _value -> __view_set( e__VW.Angle, _view, _value )
+Converted description : /// @description ex_camera_set_tilt_angle(cameraName, value)/// @function ex_camera_set_tilt_angle
+/// @param cameraName
+/// @param  value
+Converted string : line 15 : 'exCamera: Error, could not find camera with name "' -> "exCamera: Error, could not find camera with name \""
+Converted string : line 15 : '"' -> "\""
+
+Converting GML script : exCamera.gml
+Converted builtin : line 17 : view_visible[_view] = _value -> __view_set( e__VW.Visible, _view, _value )
+Converted description : /// @description ex_camera_set_visible(cameraName, value)/// @function ex_camera_set_visible
+/// @param cameraName
+/// @param  value
+Converted string : line 15 : 'exCamera: Error, could not find camera with name "' -> "exCamera: Error, could not find camera with name \""
+Converted string : line 15 : '"' -> "\""
+
+Converting GML script : exCamera.gml
+Converted builtin : line 27 : view_xview[_view] -> __view_get( e__VW.XView, _view )
+Converted builtin : line 28 : view_yview[_view] -> __view_get( e__VW.YView, _view )
+Converted builtin : line 31 : view_wview[_view] = view_wport[_view] * (_zoom_scale / 100) -> __view_set( e__VW.WView, _view, view_wport[_view] * (_zoom_scale / 100) )
+Converted builtin : line 32 : view_hview[_view] = view_hport[_view] * (_zoom_scale / 100) -> __view_set( e__VW.HView, _view, view_hport[_view] * (_zoom_scale / 100) )
+Converted description : /// @description ex_camera_set_zoom_scale(cameraName, scale)/// @function ex_camera_set_zoom_scale
+/// @param cameraName
+/// @param  scale
+Converted string : line 18 : 'exCamera: Error, could not find camera with name "' -> "exCamera: Error, could not find camera with name \""
+Converted string : line 18 : '"' -> "\""
+Converted builtin : line 34 : view_wport[_view] -> __view_get( e__VW.WPort, _view )
+Converted builtin : line 35 : view_hport[_view] -> __view_get( e__VW.HPort, _view )
+
+Converting GML script : exCamera.gml
+Converted description : /// @description ex_camera_shake(cameraName, shakeX, shakeY, shakeAngle, duration, easing, onComplete, onCompleteArguments)/// @function ex_camera_shake
+/// @param cameraName
+/// @param  shakeX
+/// @param  shakeY
+/// @param  shakeAngle
+/// @param  duration
+/// @param  easing
+/// @param  onComplete
+/// @param  onCompleteArguments
+Converted string : line 45 : 'exCamera: Error, could not find camera with name "' -> "exCamera: Error, could not find camera with name \""
+Converted string : line 45 : '"' -> "\""
+Converted string : line 61 : 'exCamera: camera "' -> "exCamera: camera \""
+Converted string : line 61 : '" has started shaking' -> "\" has started shaking"
+
+Converting GML script : exCamera.gml
+Converted description : /// @description ex_camera_tilt(cameraName, value, duration, easing, onComplete, onCompleteArguments)/// @function ex_camera_tilt
+/// @param cameraName
+/// @param  value
+/// @param  duration
+/// @param  easing
+/// @param  onComplete
+/// @param  onCompleteArguments
+Converted string : line 26 : 'exCamera: Error, could not find camera with name "' -> "exCamera: Error, could not find camera with name \""
+Converted string : line 26 : '"' -> "\""
+Converted string : line 40 : 'exCamera: camera "' -> "exCamera: camera \""
+Converted string : line 40 : '" has started tilting' -> "\" has started tilting"
+
+Converting GML script : exCamera.gml
+Converted builtin : line 44 : view_xview[_view] -> __view_get( e__VW.XView, _view )
+Converted builtin : line 46 : view_xview[_view] -> __view_get( e__VW.XView, _view )
+Converted builtin : line 48 : view_xview[_view] -> __view_get( e__VW.XView, _view )
+Converted builtin : line 53 : view_xview[_view] -> __view_get( e__VW.XView, _view )
+Converted builtin : line 45 : view_yview[_view] -> __view_get( e__VW.YView, _view )
+Converted builtin : line 47 : view_yview[_view] -> __view_get( e__VW.YView, _view )
+Converted builtin : line 49 : view_yview[_view] -> __view_get( e__VW.YView, _view )
+Converted builtin : line 54 : view_yview[_view] -> __view_get( e__VW.YView, _view )
+Converted builtin : line 44 : view_wview[_view] -> __view_get( e__VW.WView, _view )
+Converted builtin : line 46 : view_wview[_view] -> __view_get( e__VW.WView, _view )
+Converted builtin : line 45 : view_hview[_view] -> __view_get( e__VW.HView, _view )
+Converted builtin : line 47 : view_hview[_view] -> __view_get( e__VW.HView, _view )
+Converted description : /// @description ex_camera_zoom(cameraName, scale, duration, easing, onComplete, onCompleteArguments)/// @function ex_camera_zoom
+/// @param cameraName
+/// @param  scale
+/// @param  duration
+/// @param  easing
+/// @param  onComplete
+/// @param  onCompleteArguments
+Converted string : line 32 : 'exCamera: Error, could not find camera with name "' -> "exCamera: Error, could not find camera with name \""
+Converted string : line 32 : '"' -> "\""
+Converted string : line 69 : 'exCamera: Camera "' -> "exCamera: Camera \""
+Converted string : line 69 : '" has started zooming' -> "\" has started zooming"
+Converted string : line 71 : 'exCamera: Zooming "' -> "exCamera: Zooming \""
+Converted string : line 71 : '" from X: ' -> "\" from X: "
+Converted string : line 71 : ', Y: ' -> ", Y: "
+Converted string : line 71 : ', Scale: ' -> ", Scale: "
+Converted string : line 72 : ' to X: ' -> " to X: "
+Converted string : line 72 : ', Y: ' -> ", Y: "
+Converted string : line 72 : ', Scale: ' -> ", Scale: "
+
+Converting GML script : exCamera.gml
+Converted description : /// @description ex_camera_math_smoothstep(a, b, t)/// @function ex_camera_math_smoothstep
+/// @param a
+/// @param  b
+/// @param  t
+
+Converting GML script : exCamera.gml
+Converted description : /// @description ex_camera_ds_grid_delete_y(DSGridIndex, y, shift)/// @function ex_camera_ds_grid_delete_y
+/// @param DSGridIndex
+/// @param  y
+/// @param  shift
+
+added compatibility script view/__view_get.gml
+added compatibility script view/__view_set.gml
+added compatibility script view/__view_set_internal.gml
+added compatibility script view/__init_view.gml
+updated compatibility script __global_object_depths.gml

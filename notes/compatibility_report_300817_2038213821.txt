@@ -1,0 +1,48 @@
+Font fntImpact has been converted to font family KenPixel (Regular). Font has been regenerated, small inconsistencies may occur.
+macOS icon ${options_dir}\mac\icons\icon512.png written out as 32-bit.
+Windows NSIS Installer Script has been set to default due to changes in GameMaker Studio 2.
+no audiogroup for sound: crashsound - setting to default audio group.
+no audiogroup for sound: Default - setting to default audio group.
+no audiogroup for sound: Title_screen - setting to default audio group.
+no audiogroup for sound: Pickupgas - setting to default audio group.
+no audiogroup for sound: viewscores - setting to default audio group.
+no audiogroup for sound: carpickupspeed - setting to default audio group.
+no audiogroup for sound: play - setting to default audio group.
+no audiogroup for sound: otherselect - setting to default audio group.
+no audiogroup for sound: Fasttheme - setting to default audio group.
+no audiogroup for sound: levelupsound - setting to default audio group.
+no audiogroup for sound: GmDistorted - setting to default audio group.
+no audiogroup for sound: Dragonslayer - setting to default audio group.
+no audiogroup for sound: sk8bourd - setting to default audio group.
+no audiogroup for sound: Languege - setting to default audio group.
+no audiogroup for sound: Ravian - setting to default audio group.
+no audiogroup for sound: Icecreamtruckmusic - setting to default audio group.
+no audiogroup for sound: Farm - setting to default audio group.
+no audiogroup for sound: Germ - setting to default audio group.
+no audiogroup for sound: rain - setting to default audio group.
+no audiogroup for sound: Creditsmusic - setting to default audio group.
+no audiogroup for sound: SSpreview - setting to default audio group.
+game speed set to 30
+added compatibility script action/action_another_room.gml
+added compatibility script action/action_change_object.gml
+added compatibility script action/action_create_object.gml
+added compatibility script action/action_effect.gml
+added compatibility script action/action_end_game.gml
+added compatibility script action/action_end_sound.gml
+added compatibility script action/action_fullscreen.gml
+added compatibility script action/action_kill_object.gml
+added compatibility script action/action_linear_step.gml
+added compatibility script action/action_move.gml
+added compatibility script action/action_move_random.gml
+added compatibility script action/action_restart_game.gml
+added compatibility script action/action_set_alarm.gml
+added compatibility script action/action_set_motion.gml
+added compatibility script action/action_set_relative.gml
+added compatibility script action/action_set_score.gml
+added compatibility script action/action_sound.gml
+added compatibility script action/action_sprite_set.gml
+added compatibility script instance/instance_create.gml
+added compatibility script object/object_get_depth.gml
+added compatibility script action/__init_action.gml
+added compatibility script __init_global.gml
+added compatibility script __global_object_depths.gml

@@ -1,22 +1,35 @@
-/// @DnDAction : YoYo Games.Instances.Create_Instance
+/// @DnDAction : YoYo Games.Common.Execute_Code
 /// @DnDVersion : 1
-/// @DnDHash : 035374F6
-/// @DnDArgument : "xpos" "x"
-/// @DnDArgument : "ypos" "y"
-/// @DnDArgument : "objectid" "InterTOP"
-/// @DnDArgument : "layer" ""Instances_1""
-/// @DnDSaveInfo : "objectid" "a90a0656-3df8-4369-9e6e-189efdd95d70"
-instance_create_layer(x, y, "Instances_1", InterTOP);
+/// @DnDHash : 06BA0F87
+/// @DnDArgument : "code" "depth = 100;$(13_10)$(13_10)action_move("010000000", 8);$(13_10)"
+depth = 100;
 
-/// @DnDAction : YoYo Games.Movement.Set_Speed
+action_move("010000000", 8);
+
+/// @DnDAction : YoYo Games.Instances.Set_Sprite
 /// @DnDVersion : 1
-/// @DnDHash : 1F9CC5EF
-/// @DnDArgument : "speed" "8"
-/// @DnDArgument : "type" "2"
-vspeed = 8;
+/// @DnDHash : 14DF562A
+/// @DnDApplyTo : a3959826-9b89-446a-97e3-baa0e0431d19
+/// @DnDArgument : "spriteind" "angrysp"
+/// @DnDSaveInfo : "spriteind" "85dc1447-0e73-41ff-b38e-572c8272dc0a"
+with(Emotionob) {
+sprite_index = angrysp;
+image_index = 0;
+}
 
-/// @DnDAction : YoYo Games.Movement.Set_Direction_Fixed
-/// @DnDVersion : 1.1
-/// @DnDHash : 2F78E57A
-/// @DnDArgument : "direction" "270"
-direction = 270;
+/// @DnDAction : YoYo Games.Files.If_File_Exists
+/// @DnDVersion : 1
+/// @DnDHash : 3381B53E
+/// @DnDArgument : "file" ""altfile""
+var l3381B53E_0 = file_exists("altfile");
+if(l3381B53E_0)
+{
+	/// @DnDAction : YoYo Games.Instances.Set_Sprite
+	/// @DnDVersion : 1
+	/// @DnDHash : 60856148
+	/// @DnDParent : 3381B53E
+	/// @DnDArgument : "spriteind" "Interinvertsp"
+	/// @DnDSaveInfo : "spriteind" "2b28e01a-d717-478c-a42a-9033dcc641a9"
+	sprite_index = Interinvertsp;
+	image_index = 0;
+}

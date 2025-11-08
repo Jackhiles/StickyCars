@@ -1,8 +1,8 @@
 {
-    "id": "85525f6b-dfa3-48c9-9bd8-ab5e8522b0eb",
+    "id": "731fa58b-8814-4558-b95b-c9e8aef29010",
     "modelName": "GMSprite",
     "mvc": "1.12",
-    "name": "interSP",
+    "name": "Intersp",
     "For3D": false,
     "HTile": false,
     "VTile": false,
@@ -16,24 +16,24 @@
     "edgeFiltering": false,
     "frames": [
         {
-            "id": "0e21399d-4b6a-48f4-be4b-ecf4861bac16",
+            "id": "eb63e823-dd94-4980-b7f4-e2079ac98799",
             "modelName": "GMSpriteFrame",
             "mvc": "1.0",
-            "SpriteId": "85525f6b-dfa3-48c9-9bd8-ab5e8522b0eb",
+            "SpriteId": "731fa58b-8814-4558-b95b-c9e8aef29010",
             "compositeImage": {
-                "id": "508f7ea4-2e01-4ada-aec8-15e7ee251221",
+                "id": "7caca765-0ece-47c2-860b-6cdb38f9098f",
                 "modelName": "GMSpriteImage",
                 "mvc": "1.0",
-                "FrameId": "0e21399d-4b6a-48f4-be4b-ecf4861bac16",
+                "FrameId": "eb63e823-dd94-4980-b7f4-e2079ac98799",
                 "LayerId": "00000000-0000-0000-0000-000000000000"
             },
             "images": [
                 {
-                    "id": "2ddc1453-bc30-4426-b4ef-a496687f59c0",
+                    "id": "8344b39f-a556-4c59-805e-d6ca7a818bd0",
                     "modelName": "GMSpriteImage",
                     "mvc": "1.0",
-                    "FrameId": "0e21399d-4b6a-48f4-be4b-ecf4861bac16",
-                    "LayerId": "8a7318e9-750e-4e98-a9b8-c7c765131bc0"
+                    "FrameId": "eb63e823-dd94-4980-b7f4-e2079ac98799",
+                    "LayerId": "2071b8bf-227e-4ed9-b716-685dc9c6a96d"
                 }
             ]
         }
@@ -43,10 +43,10 @@
     "height": 600,
     "layers": [
         {
-            "id": "8a7318e9-750e-4e98-a9b8-c7c765131bc0",
+            "id": "2071b8bf-227e-4ed9-b716-685dc9c6a96d",
             "modelName": "GMImageLayer",
             "mvc": "1.0",
-            "SpriteId": "85525f6b-dfa3-48c9-9bd8-ab5e8522b0eb",
+            "SpriteId": "731fa58b-8814-4558-b95b-c9e8aef29010",
             "blendMode": 0,
             "isLocked": false,
             "name": "default",
@@ -56,8 +56,8 @@
     ],
     "origin": 4,
     "originLocked": false,
-    "playbackSpeed": 15,
-    "playbackSpeedType": 0,
+    "playbackSpeed": 1,
+    "playbackSpeedType": 1,
     "premultiplyAlpha": false,
     "sepmasks": false,
     "swatchColours": null,

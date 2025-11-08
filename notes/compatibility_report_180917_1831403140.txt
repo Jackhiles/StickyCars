@@ -1,0 +1,336 @@
+Converting GML script : ${project_dir}\scripts\scr_test_focus_player\scr_test_focus_player.gml
+Converted description : /// @description scr_test_focus_player()/// @function scr_test_focus_player
+
+Converting GML script : ${project_dir}\scripts\scr_ease_in_back\scr_ease_in_back.gml
+Converted description : /// @description scr_ease_in_back(time, start, change, duration)/// @function scr_ease_in_back
+/// @param time
+/// @param  start
+/// @param  change
+/// @param  duration
+
+Converting GML script : ${project_dir}\scripts\scr_ease_in_bounce\scr_ease_in_bounce.gml
+Converted description : /// @description scr_ease_in_bounce(time, start, change, duration)/// @function scr_ease_in_bounce
+/// @param time
+/// @param  start
+/// @param  change
+/// @param  duration
+
+Converting GML script : ${project_dir}\scripts\scr_ease_in_cubic\scr_ease_in_cubic.gml
+Converted description : /// @description scr_ease_in_cubic(time, start, change, duration)/// @function scr_ease_in_cubic
+/// @param time
+/// @param  start
+/// @param  change
+/// @param  duration
+
+Converting GML script : ${project_dir}\scripts\scr_ease_in_elastic\scr_ease_in_elastic.gml
+Converted description : /// @description scr_ease_in_elastic(time, start, change, duration)/// @function scr_ease_in_elastic
+/// @param time
+/// @param  start
+/// @param  change
+/// @param  duration
+
+Converting GML script : ${project_dir}\scripts\scr_ease_in_circ\scr_ease_in_circ.gml
+Converted description : /// @description scr_ease_in_circ(time, start, change, duration)/// @function scr_ease_in_circ
+/// @param time
+/// @param  start
+/// @param  change
+/// @param  duration
+
+Converting GML script : ${project_dir}\scripts\scr_ease_inout_circ\scr_ease_inout_circ.gml
+Converted description : /// @description scr_ease_inout_circ(time, start, change, duration)/// @function scr_ease_inout_circ
+/// @param time
+/// @param  start
+/// @param  change
+/// @param  duration
+
+Converting GML script : ${project_dir}\scripts\scr_ease_inout_cubic\scr_ease_inout_cubic.gml
+Converted description : /// @description scr_ease_inout_cubic(time, start, change, duration)/// @function scr_ease_inout_cubic
+/// @param time
+/// @param  start
+/// @param  change
+/// @param  duration
+
+Converting GML script : ${project_dir}\scripts\scr_ease_inout_elastic\scr_ease_inout_elastic.gml
+Converted description : /// @description scr_ease_inout_elastic(time, start, change, duration)/// @function scr_ease_inout_elastic
+/// @param time
+/// @param  start
+/// @param  change
+/// @param  duration
+
+Converting GML script : ${project_dir}\scripts\scr_ease_inout_expo\scr_ease_inout_expo.gml
+Converted description : /// @description scr_ease_inout_expo(time, start, change, duration)/// @function scr_ease_inout_expo
+/// @param time
+/// @param  start
+/// @param  change
+/// @param  duration
+
+Converting GML script : ${project_dir}\scripts\scr_ease_inout_quad\scr_ease_inout_quad.gml
+Converted description : /// @description scr_ease_inout_quad(time, start, change, duration)/// @function scr_ease_inout_quad
+/// @param time
+/// @param  start
+/// @param  change
+/// @param  duration
+
+Converting GML script : ${project_dir}\scripts\scr_ease_inout_quart\scr_ease_inout_quart.gml
+Converted description : /// @description scr_ease_inout_quart(time, start, change, duration)/// @function scr_ease_inout_quart
+/// @param time
+/// @param  start
+/// @param  change
+/// @param  duration
+
+Converting GML script : ${project_dir}\scripts\scr_ease_inout_quint\scr_ease_inout_quint.gml
+Converted description : /// @description scr_ease_inout_quint(time, start, change, duration)/// @function scr_ease_inout_quint
+/// @param time
+/// @param  start
+/// @param  change
+/// @param  duration
+
+Converting GML script : ${project_dir}\scripts\scr_ease_in_quad\scr_ease_in_quad.gml
+Converted description : /// @description scr_ease_in_quad(time, start, change, duration)/// @function scr_ease_in_quad
+/// @param time
+/// @param  start
+/// @param  change
+/// @param  duration
+
+Converting GML script : ${project_dir}\scripts\scr_ease_inout_sine\scr_ease_inout_sine.gml
+Converted description : /// @description scr_ease_inout_sine(time, start, change, duration)/// @function scr_ease_inout_sine
+/// @param time
+/// @param  start
+/// @param  change
+/// @param  duration
+
+Converting GML script : ${project_dir}\scripts\scr_ease_linear\scr_ease_linear.gml
+Converted description : /// @description scr_ease_linear(time, start, change, duration)/// @function scr_ease_linear
+/// @param time
+/// @param  start
+/// @param  change
+/// @param  duration
+
+Converting GML script : ${project_dir}\scripts\scr_ease_in_quint\scr_ease_in_quint.gml
+Converted description : /// @description scr_ease_in_quint(time, start, change, duration)/// @function scr_ease_in_quint
+/// @param time
+/// @param  start
+/// @param  change
+/// @param  duration
+
+Converting GML script : ${project_dir}\scripts\scr_ease_inout_back\scr_ease_inout_back.gml
+Converted description : /// @description scr_ease_inout_back(time, start, change, duration)/// @function scr_ease_inout_back
+/// @param time
+/// @param  start
+/// @param  change
+/// @param  duration
+
+Converting GML script : ${project_dir}\scripts\scr_ease_inout_bounce\scr_ease_inout_bounce.gml
+Converted description : /// @description scr_ease_inout_bounce(time, start, change, duration)/// @function scr_ease_inout_bounce
+/// @param time
+/// @param  start
+/// @param  change
+/// @param  duration
+
+Converting GML script : ${project_dir}\scripts\scr_ease_in_expo\scr_ease_in_expo.gml
+Converted description : /// @description scr_ease_in_expo(time, start, change, duration)/// @function scr_ease_in_expo
+/// @param time
+/// @param  start
+/// @param  change
+/// @param  duration
+
+Converting GML script : ${project_dir}\scripts\scr_ease_out_quart\scr_ease_out_quart.gml
+Converted description : /// @description scr_ease_out_quart(time, start, change, duration)/// @function scr_ease_out_quart
+/// @param time
+/// @param  start
+/// @param  change
+/// @param  duration
+
+Converting GML script : ${project_dir}\scripts\scr_ease_out_sine\scr_ease_out_sine.gml
+Converted description : /// @description scr_ease_out_sine(time, start, change, duration)/// @function scr_ease_out_sine
+/// @param time
+/// @param  start
+/// @param  change
+/// @param  duration
+
+Converting GML script : ${project_dir}\scripts\scr_ease_slowmo\scr_ease_slowmo.gml
+Converted description : /// @description scr_ease_slowmo(time, start, change, duration)/// @function scr_ease_slowmo
+/// @param time
+/// @param  start
+/// @param  change
+/// @param  duration
+
+Converting GML script : ${project_dir}\scripts\scr_ease_in_sine\scr_ease_in_sine.gml
+Converted description : /// @description scr_ease_in_sine(time, start, change, duration)/// @function scr_ease_in_sine
+/// @param time
+/// @param  start
+/// @param  change
+/// @param  duration
+
+Converting GML script : ${project_dir}\scripts\scr_ease_in_quart\scr_ease_in_quart.gml
+Converted description : /// @description scr_ease_in_quart(time, start, change, duration)/// @function scr_ease_in_quart
+/// @param time
+/// @param  start
+/// @param  change
+/// @param  duration
+
+Converting GML script : ${project_dir}\scripts\scr_ease_step\scr_ease_step.gml
+Converted description : /// @description scr_ease_step(time, start, change, duration, steps)/// @function scr_ease_step
+/// @param time
+/// @param  start
+/// @param  change
+/// @param  duration
+/// @param  steps
+
+Font fnt_ex_camera_test has been converted to font family Arial (Regular). Font has been regenerated, small inconsistencies may occur.
+Converting GML script : ${project_dir}\objects\obj_ex_camera\Create_0.gml
+Converted description : /// @description  Initialize
+
+Converting GML script : ${project_dir}\objects\obj_ex_camera\Draw_64.gml
+Converted description : /// @description  Draw camera effects on GUI
+
+Converting GML script : ${project_dir}\objects\obj_ex_camera\Draw_0.gml
+Converted builtin : line 434 : view_xview[_view] -> __view_get( e__VW.XView, _view )
+Converted builtin : line 436 : view_xview[_view] -> __view_get( e__VW.XView, _view )
+Converted builtin : line 456 : view_xview[_view] -> __view_get( e__VW.XView, _view )
+Converted builtin : line 458 : view_xview[_view] -> __view_get( e__VW.XView, _view )
+Converted builtin : line 827 : view_xview[_view] = _scroll_x_offset+_zoom_x_offset+_shake_offset_x -> __view_set( e__VW.XView, _view, _scroll_x_offset+_zoom_x_offset+_shake_offset_x )
+Converted builtin : line 435 : view_yview[_view] -> __view_get( e__VW.YView, _view )
+Converted builtin : line 437 : view_yview[_view] -> __view_get( e__VW.YView, _view )
+Converted builtin : line 457 : view_yview[_view] -> __view_get( e__VW.YView, _view )
+Converted builtin : line 459 : view_yview[_view] -> __view_get( e__VW.YView, _view )
+Converted builtin : line 828 : view_yview[_view] = _scroll_y_offset+_zoom_y_offset+_shake_offset_y -> __view_set( e__VW.YView, _view, _scroll_y_offset+_zoom_y_offset+_shake_offset_y )
+Converted builtin : line 436 : view_wview[_view] -> __view_get( e__VW.WView, _view )
+Converted builtin : line 458 : view_wview[_view] -> __view_get( e__VW.WView, _view )
+Converted builtin : line 628 : view_wview[_view] = _resize_value_width -> __view_set( e__VW.WView, _view, _resize_value_width )
+Converted builtin : line 726 : view_wview[_view] = view_wport[_view] * (_zoom_scale / 100) -> __view_set( e__VW.WView, _view, view_wport[_view] * (_zoom_scale / 100) )
+Converted builtin : line 437 : view_hview[_view] -> __view_get( e__VW.HView, _view )
+Converted builtin : line 459 : view_hview[_view] -> __view_get( e__VW.HView, _view )
+Converted builtin : line 629 : view_hview[_view] = _resize_value_height -> __view_set( e__VW.HView, _view, _resize_value_height )
+Converted builtin : line 727 : view_hview[_view] = view_hport[_view] * (_zoom_scale / 100) -> __view_set( e__VW.HView, _view, view_hport[_view] * (_zoom_scale / 100) )
+Converted builtin : line 253 : view_angle[_view] = _value -> __view_set( e__VW.Angle, _view, _value )
+Converted builtin : line 511 : view_angle[_view] = _ex_cameras[# _ex_camera._tilt_angle, _table_row] -> __view_set( e__VW.Angle, _view, _ex_cameras[# _ex_camera._tilt_angle, _table_row] )
+Converted builtin : line 830 : view_angle[_view] = _ex_cameras[# _ex_camera._tilt_angle, _table_row]+_shake_offset_angle -> __view_set( e__VW.Angle, _view, _ex_cameras[# _ex_camera._tilt_angle, _table_row]+_shake_offset_angle )
+Converted builtin : line 604 : view_xport[_view] -> __view_get( e__VW.XPort, _view )
+Converted builtin : line 624 : view_xport[_view] = _resize_value_x -> __view_set( e__VW.XPort, _view, _resize_value_x )
+Converted builtin : line 605 : view_yport[_view] -> __view_get( e__VW.YPort, _view )
+Converted builtin : line 625 : view_yport[_view] = _resize_value_y -> __view_set( e__VW.YPort, _view, _resize_value_y )
+Converted builtin : line 626 : view_wport[_view] = _resize_value_width -> __view_set( e__VW.WPort, _view, _resize_value_width )
+Converted builtin : line 627 : view_hport[_view] = _resize_value_height -> __view_set( e__VW.HPort, _view, _resize_value_height )
+Converted description : /// @description  Update and Draw cameras
+Converted string : line 70 : 'exCamera: Camera "' -> "exCamera: Camera \""
+Converted string : line 70 : '" has ended flashing' -> "\" has ended flashing"
+Converted string : line 107 : 'exCamera: Error in camera with name: "' -> "exCamera: Error in camera with name: \""
+Converted string : line 107 : '", onComplete script to trigger has too few (less than 0) or too many arguments (max 9 [0-8] allowed)' -> "\", onComplete script to trigger has too few (less than 0) or too many arguments (max 9 [0-8] allowed)"
+Converted string : line 174 : 'exCamera: Camera "' -> "exCamera: Camera \""
+Converted string : line 174 : '" has ended scrolling' -> "\" has ended scrolling"
+Converted string : line 211 : 'exCamera: Error in camera with name: "' -> "exCamera: Error in camera with name: \""
+Converted string : line 211 : '", onComplete script to trigger has too few (less than 0) or too many arguments (max 9 [0-8] allowed)' -> "\", onComplete script to trigger has too few (less than 0) or too many arguments (max 9 [0-8] allowed)"
+Converted string : line 268 : 'exCamera: Camera "' -> "exCamera: Camera \""
+Converted string : line 268 : '" has ended tilting' -> "\" has ended tilting"
+Converted string : line 305 : 'exCamera: Error in camera with name: "' -> "exCamera: Error in camera with name: \""
+Converted string : line 305 : '", onComplete script to trigger has too few (less than 0) or too many arguments (max 9 [0-8] allowed)' -> "\", onComplete script to trigger has too few (less than 0) or too many arguments (max 9 [0-8] allowed)"
+Converted string : line 359 : 'exCamera: Camera "' -> "exCamera: Camera \""
+Converted string : line 359 : '" has ended fading' -> "\" has ended fading"
+Converted string : line 396 : 'exCamera: Error in camera with name: "' -> "exCamera: Error in camera with name: \""
+Converted string : line 396 : '", onComplete script to trigger has too few (less than 0) or too many arguments (max 9 [0-8] allowed)' -> "\", onComplete script to trigger has too few (less than 0) or too many arguments (max 9 [0-8] allowed)"
+Converted string : line 524 : 'exCamera: Camera "' -> "exCamera: Camera \""
+Converted string : line 524 : '" has ended shaking' -> "\" has ended shaking"
+Converted string : line 561 : 'exCamera: Error in camera with name: "' -> "exCamera: Error in camera with name: \""
+Converted string : line 561 : '", onComplete script to trigger has too few (less than 0) or too many arguments (max 9 [0-8] allowed)' -> "\", onComplete script to trigger has too few (less than 0) or too many arguments (max 9 [0-8] allowed)"
+Converted string : line 677 : 'exCamera: Error in camera with name: "' -> "exCamera: Error in camera with name: \""
+Converted string : line 677 : '", onComplete script to trigger has too few (less than 0) or too many arguments (max 9 [0-8] allowed)' -> "\", onComplete script to trigger has too few (less than 0) or too many arguments (max 9 [0-8] allowed)"
+Converted string : line 768 : 'exCamera: Camera "' -> "exCamera: Camera \""
+Converted string : line 768 : '" has ended zooming' -> "\" has ended zooming"
+Converted string : line 806 : 'exCamera: Error in camera with name: "' -> "exCamera: Error in camera with name: \""
+Converted string : line 806 : '", onComplete script to trigger has too few (less than 0) or too many arguments (max 9 [0-8] allowed)' -> "\", onComplete script to trigger has too few (less than 0) or too many arguments (max 9 [0-8] allowed)"
+Converted builtin : line 726 : view_wport[_view] -> __view_get( e__VW.WPort, _view )
+Converted builtin : line 727 : view_hport[_view] -> __view_get( e__VW.HPort, _view )
+
+Converting GML script : ${project_dir}\objects\obj_ex_camera_demo_camera\Create_0.gml
+Converted description : /// @description  IMPORTANT: Initialize exCamera FIRST, setup Camera next
+
+Converting GML script : ${project_dir}\objects\obj_ex_camera_demo_camera\Alarm_0.gml
+Converted description : /// @description  Reset camera follow back to object
+
+Converting GML script : ${project_dir}\objects\obj_ex_camera_demo_camera\Step_0.gml
+Converted description : /// @description  Follow player and play Effects
+
+Converting GML script : ${project_dir}\objects\obj_ex_camera_demo_camera\Mouse_50.gml
+Converted description : /// @description  Test Effects (Mobile)/// @function  Test Effects 
+/// @param Mobile
+
+Converting GML script : ${project_dir}\objects\obj_ex_camera_demo_camera\Other_5.gml
+Converted description : /// @description  Cleanup Camera
+
+Converting GML script : ${project_dir}\objects\obj_ex_camera_demo_player\Step_0.gml
+Converted description : /// @description  Movement
+
+Converting GML script : ${project_dir}\objects\obj_ex_camera_demo_player\Mouse_53.gml
+Converted description : /// @description  Get X,Y Coordinates
+
+Converting GML script : ${project_dir}\objects\obj_ex_camera_demo_player\Draw_64.gml
+Converted description : /// @description  Draw text
+
+Converting GML script : ${project_dir}\objects\obj_ex_camera_demo_player\KeyPress_82.gml
+Converted description : /// @description  Restart room
+
+Converting GML script : ${project_dir}\objects\obj_ex_camera_demo_player\KeyPress_27.gml
+Converted description : /// @description  Quit game
+
+Converting GML script : ${project_dir}\objects\obj_ex_camera_demo_player\KeyPress_8.gml
+Converted description : /// @description  Restart room (Mobile)/// @function  Restart room 
+/// @param Mobile
+
+Converting GML script : ${project_dir}\scripts\scr_ease_out_back\scr_ease_out_back.gml
+Converted description : /// @description scr_ease_out_back(time, start, change, duration)/// @function scr_ease_out_back
+/// @param time
+/// @param  start
+/// @param  change
+/// @param  duration
+
+Converting GML script : ${project_dir}\scripts\scr_ease_out_bounce\scr_ease_out_bounce.gml
+Converted description : /// @description scr_ease_out_bounce(time, start, change, duration)/// @function scr_ease_out_bounce
+/// @param time
+/// @param  start
+/// @param  change
+/// @param  duration
+
+Converting GML script : ${project_dir}\scripts\scr_ease_out_circ\scr_ease_out_circ.gml
+Converted description : /// @description scr_ease_out_circ(time, start, change, duration)/// @function scr_ease_out_circ
+/// @param time
+/// @param  start
+/// @param  change
+/// @param  duration
+
+Converting GML script : ${project_dir}\scripts\scr_ease_out_cubic\scr_ease_out_cubic.gml
+Converted description : /// @description scr_ease_out_cubic(time, start, change, duration)/// @function scr_ease_out_cubic
+/// @param time
+/// @param  start
+/// @param  change
+/// @param  duration
+
+Converting GML script : ${project_dir}\scripts\scr_ease_out_elastic\scr_ease_out_elastic.gml
+Converted description : /// @description scr_ease_out_elastic(time, start, change, duration)/// @function scr_ease_out_elastic
+/// @param time
+/// @param  start
+/// @param  change
+/// @param  duration
+
+Converting GML script : ${project_dir}\scripts\scr_ease_out_expo\scr_ease_out_expo.gml
+Converted description : /// @description scr_ease_out_expo(time, start, change, duration)/// @function scr_ease_out_expo
+/// @param time
+/// @param  start
+/// @param  change
+/// @param  duration
+
+Converting GML script : ${project_dir}\scripts\scr_ease_out_quad\scr_ease_out_quad.gml
+Converted description : /// @description scr_ease_out_quad(time, start, change, duration)/// @function scr_ease_out_quad
+/// @param time
+/// @param  start
+/// @param  change
+/// @param  duration
+
+Converting GML script : ${project_dir}\scripts\scr_ease_out_quint\scr_ease_out_quint.gml
+Converted description : /// @description scr_ease_out_quint(time, start, change, duration)/// @function scr_ease_out_quint
+/// @param time
+/// @param  start
+/// @param  change
+/// @param  duration
+
+added compatibility script draw/draw_set_blend_mode.gml
